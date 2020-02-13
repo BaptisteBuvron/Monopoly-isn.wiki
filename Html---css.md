@@ -1,4 +1,4 @@
-# Html
+# HTML
 
 Le plateau de jeu est créer entièrement en html et css : 
 
@@ -25,4 +25,4 @@ Chaque `div` peut comporter les classes suivantes:
             <div class="title"></div>
         </div>
 
-fr
+# CSS
